@@ -1,0 +1,55 @@
+{
+  "class_groups": {
+    "columns": [
+      "id",
+      "name",
+      "schedule_calls"
+    ],
+    "rows": [
+      [
+        1,
+        "8ю",
+        null
+      ]
+    ]
+  },
+  "users": {
+    "columns": [
+      "id",
+      "telegram_id",
+      "full_name",
+      "role",
+      "class_group_id"
+    ],
+    "rows": [
+      [
+        1,
+        1761349404,
+        "Milka⁴²",
+        "student",
+        1
+      ]
+    ]
+  },
+  "schedules": {
+    "columns": [
+      "id",
+      "class_group_id",
+      "day_of_week",
+      "lesson_number",
+      "subject_name"
+    ],
+    "rows": []
+  },
+  "homeworks": {
+    "columns": [
+      "id",
+      "class_group_id",
+      "subject_name",
+      "content",
+      "attachment_id",
+      "date_assigned"
+    ],
+    "rows": []
+  }
+}
